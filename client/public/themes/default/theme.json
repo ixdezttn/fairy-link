@@ -1,0 +1,46 @@
+{
+  "name": "default",
+  "colors": {
+    "background": "#FFF4E6",
+    "backgroundFever": "#3A2463",
+    "panel": "#FFE3EE",
+    "bottle": "#FFFFFF",
+    "bottleBorder": "#E9A8CF",
+    "primary": "#FF6F9F",
+    "accent": "#7C5CFF",
+    "text": "#4A3A5A",
+    "textLight": "#FFFFFF"
+  },
+  "images": {
+    "background": null,
+    "bomb": null,
+    "thorn": null,
+    "ice": null,
+    "pumpkin": null,
+    "wild_dwarf": null,
+    "poison_apple": null,
+    "frog": null
+  },
+  "characters": {
+    "red_hood": "characters/red_hood.png",
+    "cinderella": "characters/cinderella.png",
+    "snow_white": "characters/snow_white.png",
+    "sleeping_beauty": "characters/sleeping_beauty.png",
+    "rapunzel": "characters/rapunzel.png",
+    "little_mermaid": "characters/little_mermaid.png",
+    "pinocchio": "characters/pinocchio.png",
+    "jack": "characters/jack.png",
+    "aladdin": "characters/aladdin.png",
+    "puss_in_boots": "characters/puss_in_boots.png",
+    "snow_queen": "characters/snow_queen.png",
+    "three_pigs": "characters/three_pigs.png"
+  },
+  "audio": {
+    "bgm": null,
+    "chain": null,
+    "clear": null,
+    "bomb": null,
+    "skill": null,
+    "fever": null
+  }
+}

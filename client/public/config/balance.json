@@ -1,0 +1,23 @@
+{
+  "matchSeconds": 60,
+  "tsumCount": 48,
+  "tsumRadius": 44,
+  "tsumRadiusVariance": 0.08,
+  "typesOnBoard": 5,
+  "chainMin": 3,
+  "linkRangeFactor": 1.75,
+  "bombLevels": [7, 10, 15],
+  "bombRadius": [150, 200, 270],
+  "feverGauge": 60,
+  "feverSeconds": 8,
+  "feverMultiplier": 2,
+  "comboWindowMs": 3000,
+  "comboStep": 0.03,
+  "comboMaxBonus": 1.0,
+  "scoring": {
+    "perTsum": 100,
+    "longChainBonus": 60,
+    "bombPerTsum": 150,
+    "skillPerTsum": 120
+  }
+}

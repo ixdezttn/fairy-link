@@ -1,0 +1,182 @@
+[
+  {
+    "id": "red_hood",
+    "name": { "zh-TW": "小紅帽", "en": "Red Riding Hood" },
+    "story": { "zh-TW": "提著籃子去探望外婆的女孩", "en": "A girl visiting grandma with her basket" },
+    "color": "#E53935",
+    "colorGroup": "red",
+    "glyph": "♥",
+    "skill": {
+      "type": "randomClear",
+      "name": { "zh-TW": "外婆的籃子", "en": "Grandma's Basket" },
+      "desc": { "zh-TW": "隨機收走 12～18 個角色", "en": "Collects 12-18 random characters" },
+      "chargeNeeded": 18,
+      "params": { "min": 12, "max": 18 }
+    }
+  },
+  {
+    "id": "cinderella",
+    "name": { "zh-TW": "灰姑娘", "en": "Cinderella" },
+    "story": { "zh-TW": "魔法只持續到午夜十二點", "en": "The magic lasts until midnight" },
+    "color": "#4F8DF5",
+    "colorGroup": "blue",
+    "glyph": "★",
+    "skill": {
+      "type": "transform",
+      "name": { "zh-TW": "午夜十二點", "en": "Stroke of Midnight" },
+      "desc": { "zh-TW": "把附近 10 個角色變成灰姑娘", "en": "Turns 10 nearby characters into Cinderella" },
+      "chargeNeeded": 20,
+      "params": { "count": 10 }
+    }
+  },
+  {
+    "id": "snow_white",
+    "name": { "zh-TW": "白雪公主", "en": "Snow White" },
+    "story": { "zh-TW": "森林裡七個小矮人的好朋友", "en": "Friend of the seven dwarfs in the woods" },
+    "color": "#8E44AD",
+    "colorGroup": "dark",
+    "glyph": "♛",
+    "skill": {
+      "type": "wildDwarfs",
+      "name": { "zh-TW": "七個小矮人", "en": "Seven Dwarfs" },
+      "desc": { "zh-TW": "變出 7 個萬用小矮人，可與任何角色連線", "en": "Summons 7 wild dwarfs that link with any hero" },
+      "chargeNeeded": 17,
+      "params": { "count": 7 }
+    }
+  },
+  {
+    "id": "sleeping_beauty",
+    "name": { "zh-TW": "睡美人", "en": "Sleeping Beauty" },
+    "story": { "zh-TW": "被紡錘刺中後沉睡百年的公主", "en": "Fell into a hundred-year slumber" },
+    "color": "#C2599B",
+    "colorGroup": "pink_purple",
+    "glyph": "☾",
+    "skill": {
+      "type": "timeFreeze",
+      "name": { "zh-TW": "百年沉睡", "en": "Hundred-Year Sleep" },
+      "desc": { "zh-TW": "倒數計時暫停 4 秒（連線對戰改為 4 秒得分 ×1.8 並消除 6 個）", "en": "Pauses timer for 4s (Online: 1.8x score for 4s + clears 6)" },
+      "chargeNeeded": 19,
+      "params": { "seconds": 4, "onlineMult": 1.8, "onlineClear": 6 }
+    }
+  },
+  {
+    "id": "rapunzel",
+    "name": { "zh-TW": "長髮公主", "en": "Rapunzel" },
+    "story": { "zh-TW": "從高塔垂下長長的金髮", "en": "Let down your long golden hair" },
+    "color": "#F4B400",
+    "colorGroup": "pink_purple",
+    "glyph": "✿",
+    "skill": {
+      "type": "columnClear",
+      "name": { "zh-TW": "垂下長髮", "en": "Let Down Your Hair" },
+      "desc": { "zh-TW": "消除垂直一整列", "en": "Clears a vertical column" },
+      "chargeNeeded": 16,
+      "params": { "width": 180 }
+    }
+  },
+  {
+    "id": "little_mermaid",
+    "name": { "zh-TW": "小美人魚", "en": "Little Mermaid" },
+    "story": { "zh-TW": "在海面上化作晶瑩泡沫的人魚公主", "en": "Mermaid princess of the shimmering sea foam" },
+    "color": "#16A085",
+    "colorGroup": "red",
+    "glyph": "♪",
+    "skill": {
+      "type": "bubblePop",
+      "name": { "zh-TW": "海之泡沫", "en": "Sea Foam" },
+      "desc": { "zh-TW": "將中心範圍角色化為泡沫消除，並留下 1 顆炸彈", "en": "Pops a cluster in sea bubbles and leaves 1 bomb" },
+      "chargeNeeded": 17,
+      "params": { "radius": 185 }
+    }
+  },
+  {
+    "id": "pinocchio",
+    "name": { "zh-TW": "小木偶", "en": "Pinocchio" },
+    "story": { "zh-TW": "一說謊鼻子就會變長", "en": "His nose grows when he lies" },
+    "color": "#A0683A",
+    "colorGroup": "brown_orange",
+    "glyph": "◆",
+    "skill": {
+      "type": "rowClear",
+      "name": { "zh-TW": "說謊鼻", "en": "Growing Nose" },
+      "desc": { "zh-TW": "消除水平一整排", "en": "Clears a horizontal row" },
+      "chargeNeeded": 16,
+      "params": { "height": 160 }
+    }
+  },
+  {
+    "id": "jack",
+    "name": { "zh-TW": "傑克", "en": "Jack" },
+    "story": { "zh-TW": "種下魔豆爬上雲端巨人的城堡", "en": "Climbed the magic beanstalk into the clouds" },
+    "color": "#43A047",
+    "colorGroup": "brown_orange",
+    "glyph": "♣",
+    "skill": {
+      "type": "beanstalk",
+      "name": { "zh-TW": "衝天魔豆藤", "en": "Giant Beanstalk" },
+      "desc": { "zh-TW": "魔豆藤從瓶底蜿蜒竄向頂端，貫穿消除沿途角色", "en": "A giant vine winds from bottom to top, clearing its path" },
+      "chargeNeeded": 16,
+      "params": { "width": 165 }
+    }
+  },
+  {
+    "id": "aladdin",
+    "name": { "zh-TW": "阿拉丁", "en": "Aladdin" },
+    "story": { "zh-TW": "擦亮神燈喚醒實現願望的精靈", "en": "Rubbed the magic lamp to summon the Genie" },
+    "color": "#5C6BC0",
+    "colorGroup": "dark",
+    "glyph": "✦",
+    "skill": {
+      "type": "threeWishes",
+      "name": { "zh-TW": "神燈三願", "en": "Three Wishes" },
+      "desc": { "zh-TW": "隨機觸發：大量消除 18 個／生成 3 顆炸彈／6 秒得分 ×2.2", "en": "Random wish: clear 18 / spawn 3 bombs / 2.2x score for 6s" },
+      "chargeNeeded": 16,
+      "params": { "clearCount": 18, "bombs": 3, "seconds": 6, "mult": 2.2 }
+    }
+  },
+  {
+    "id": "puss_in_boots",
+    "name": { "zh-TW": "穿靴子的貓", "en": "Puss in Boots" },
+    "story": { "zh-TW": "機智瀟灑、替主人贏得財富的貓劍客", "en": "A clever swashbuckling cat who won a fortune" },
+    "color": "#D97724",
+    "colorGroup": "brown_orange",
+    "glyph": "⚔",
+    "skill": {
+      "type": "scoreBuff",
+      "name": { "zh-TW": "侯爵的財寶", "en": "Marquis's Fortune" },
+      "desc": { "zh-TW": "揮劍消除 8 個角色，且接下來 8 秒得分 ×1.6", "en": "Slashes 8 characters and boosts score by 1.6x for 8s" },
+      "chargeNeeded": 15,
+      "params": { "seconds": 8, "mult": 1.6, "selfClear": 8 }
+    }
+  },
+  {
+    "id": "snow_queen",
+    "name": { "zh-TW": "冰雪女王", "en": "Snow Queen" },
+    "story": { "zh-TW": "擁有能冰封一切的魔鏡", "en": "Her mirror freezes everything" },
+    "color": "#38C6D9",
+    "colorGroup": "blue",
+    "glyph": "❄",
+    "skill": {
+      "type": "freezeOpponent",
+      "name": { "zh-TW": "冰封之鏡", "en": "Frozen Mirror" },
+      "desc": { "zh-TW": "冰凍對手 8 個角色，並消除自己 6 個", "en": "Freezes 8 rival characters and clears 6 of yours" },
+      "chargeNeeded": 14,
+      "params": { "count": 8, "selfClear": 6 }
+    }
+  },
+  {
+    "id": "three_pigs",
+    "name": { "zh-TW": "三隻小豬", "en": "Three Little Pigs" },
+    "story": { "zh-TW": "大野狼也吹不倒的磚頭房子", "en": "A brick house the wolf can't blow down" },
+    "color": "#F28CB8",
+    "colorGroup": "pink_purple",
+    "glyph": "⌂",
+    "skill": {
+      "type": "shield",
+      "name": { "zh-TW": "磚頭房子", "en": "Brick House" },
+      "desc": { "zh-TW": "擋下接下來 2 次干擾，並消除自己 8 個", "en": "Blocks the next 2 attacks and clears 8 of yours" },
+      "chargeNeeded": 15,
+      "params": { "charges": 2, "selfClear": 8 }
+    }
+  }
+]

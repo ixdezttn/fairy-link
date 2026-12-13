@@ -1,0 +1,82 @@
+[
+  {
+    "id": "fog",
+    "name": { "zh-TW": "巫婆的迷霧", "en": "Witch's Fog" },
+    "desc": { "zh-TW": "瓶子中段被紫色濃霧遮住，看不清角色顏色。4 秒後散去。", "en": "Purple fog covers the middle of the bottle for 4s." },
+    "icon": "🌫️",
+    "durationMs": 4000,
+    "count": 1
+  },
+  {
+    "id": "freeze",
+    "name": { "zh-TW": "冰雪封印", "en": "Ice Seal" },
+    "desc": { "zh-TW": "冰凍 5～8 顆角色。冰凍的角色第一次被連到只會碎冰不會消除；在旁邊消除或用炸彈也能解凍。", "en": "Freezes 5-8 characters. A frozen one only cracks the first time it's linked; nearby clears or bombs also thaw it." },
+    "icon": "🧊",
+    "durationMs": 0,
+    "count": 5
+  },
+  {
+    "id": "thorns",
+    "name": { "zh-TW": "荊棘球", "en": "Bramble Thorns" },
+    "desc": { "zh-TW": "掉入 4～6 顆無法點擊、無法連線的荊棘球佔空間。在它旁邊消除或用炸彈即可清掉。", "en": "Drops 4-6 unlinkable thorn balls. Clear next to them or bomb them away." },
+    "icon": "🌹",
+    "durationMs": 0,
+    "count": 4
+  },
+  {
+    "id": "blow",
+    "name": { "zh-TW": "大野狼吹氣", "en": "Big Bad Wolf Gust" },
+    "desc": { "zh-TW": "瞬間切斷正在畫的線，並把瓶中所有角色吹亂、畫面震動。", "en": "Instantly breaks your current line and scatters every character." },
+    "icon": "🐺",
+    "durationMs": 500,
+    "count": 1
+  },
+  {
+    "id": "pumpkin",
+    "name": { "zh-TW": "南瓜混入", "en": "Pumpkin Mix-in" },
+    "desc": { "zh-TW": "掉下 4 顆南瓜，並在 6 秒內讓角色種類從 5 種變 6 種，更難連。南瓜湊 3 顆可正常消除。", "en": "Drops 4 pumpkins and adds a 6th type for 6s. Pumpkins can be linked normally." },
+    "icon": "🎃",
+    "durationMs": 6000,
+    "count": 4
+  },
+  {
+    "id": "mirror",
+    "name": { "zh-TW": "顛倒魔鏡", "en": "Upside-Down Mirror" },
+    "desc": { "zh-TW": "瓶內重力上下顛倒，所有角色浮到瓶頂。3.8 秒後恢復。", "en": "Gravity flips and everything floats to the top for 3.8s." },
+    "icon": "🪞",
+    "durationMs": 3800,
+    "count": 1
+  },
+  {
+    "id": "shrink",
+    "name": { "zh-TW": "縮小魔藥", "en": "Drink-Me Potion" },
+    "desc": { "zh-TW": "把 9 顆以上角色縮成迷你尺寸，鑽進縫隙不好找。5 秒後恢復，期間仍可連線。", "en": "Shrinks 9+ characters to mini size for 5s. They can still be linked." },
+    "icon": "🧪",
+    "durationMs": 5000,
+    "count": 9
+  },
+  {
+    "id": "poison_apple",
+    "name": { "zh-TW": "壞皇后毒蘋果", "en": "Poison Apple" },
+    "desc": { "zh-TW": "掉下 3～4 顆毒蘋果。點到或拉線滑過會炸出毒煙：斷線並冰凍周圍 3 顆。在旁邊消除、炸彈或等 8 秒即可淨化。", "en": "Drops 3-4 poison apples. Touching one breaks your line and freezes 3 nearby. Clear next to it, bomb it, or wait 8s." },
+    "icon": "🍎",
+    "durationMs": 8000,
+    "count": 3
+  },
+  {
+    "id": "darkness",
+    "name": { "zh-TW": "黑森林燭光", "en": "Midnight Candle" },
+    "desc": { "zh-TW": "瓶子熄燈，只剩一圈跟著手指移動的燭光照亮角色。4.5 秒後恢復。", "en": "The bottle goes dark except for a candle light that follows your finger, for 4.5s." },
+    "icon": "🕯️",
+    "durationMs": 4500,
+    "count": 1
+  },
+  {
+    "id": "frog_curse",
+    "name": { "zh-TW": "青蛙詛咒", "en": "Frog Prince Curse" },
+    "desc": { "zh-TW": "優先把你的主角球變成青蛙，偷走技能充能。青蛙湊 3 隻可正常消除。", "en": "Turns your hero balls into frogs, stealing skill charge. Frogs can be linked normally." },
+    "icon": "🐸",
+    "durationMs": 0,
+    "count": 5
+  }
+]

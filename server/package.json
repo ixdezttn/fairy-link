@@ -1,0 +1,22 @@
+{
+  "name": "fairy-link-server",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "tunnel": "cloudflared tunnel --url http://localhost:2567",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/ws": "^8.18.2",
+    "cloudflared": "^0.9.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
